@@ -18,6 +18,7 @@ supported_flags = cc.get_supported_arguments(extra_flags)
 core_src = [
   'src/common/lstring.c',
   'src/common/event.c',
+  'src/common/stringview.c',
   'src/network/connectionHandler.c',
   'src/bufferPool/pageTable.c',
   'src/bufferPool/bufferPool.c',

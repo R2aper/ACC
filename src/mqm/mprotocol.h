@@ -2,8 +2,8 @@
 
 #include <stdint.h>
 
-#include "src/network/morgusock.h"
 #include "src/common/lstring.h"
+#include "src/network/morgusock.h"
 
 #define MPROTOCOL_VER 1
 
@@ -54,7 +54,7 @@ char* GetMorgunovProtocolQuery(MorguSocket* socket, uint16_t dataLength);
 /**
  * @brief Formats protocol header into human readable c-string
  * 
- * @param header [Borrows] Header structure pointer
+ * @param header [Observes] Header structure pointer
  * @return [Transfers Ownership] Readable LString
  */
 LString* FormatMorgunovProtocolHeader(MorgunovProtocolHeader* header);

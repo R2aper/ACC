@@ -2,7 +2,7 @@
  * @file dynarray.h 
  * @brief defines DynArray (dynamic, length-prefixed array)
  */
-
+#pragma once
 
 #include <stdio.h>
 #include <stdlib.h>
